@@ -1,0 +1,69 @@
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- Build Outputs ----
+dist/
+build/
+.cache/
+.vite/
+.next/
+out/
+
+# ---- Environment Variables / Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Logs ----
+*.log
+logs/
+debug.log
+.log/
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- Editor Files ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Coverage ----
+coverage/
+*.lcov
+
+# ---- Local config ----
+*.local
+*.secret
+secret/
+config.local.json
+
+# ---- Temp files ----
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ---- Storybook ----
+storybook-static/
+
+# ---- Lock files (if not needed) ----
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ---- Misc ----
+.sass-cache/
+.eslintcache
+.parcel-cache/
+
+# ---- Firebase / Secrets (if accidentally included) ----
+firebase-debug.log
+google-services.json
+GoogleService-Info.plist

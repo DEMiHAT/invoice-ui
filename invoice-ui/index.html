@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invoice UI</title>
+
+    <!-- Optionally include Bootstrap CSS here if not using CDN elsewhere -->
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+    />
+</head>
+
+<body>
+
+<!-- 🔥 ADD TOAST CONTAINER RIGHT HERE -->
+<div class="toast-container position-fixed top-0 end-0 p-3">
+    <div
+            id="toast"
+            class="toast align-items-center text-bg-primary border-0"
+            role="alert"
+    >
+        <div class="d-flex">
+            <div id="toast-message" class="toast-body"></div>
+            <button
+                    type="button"
+                    class="btn-close btn-close-white me-2 m-auto"
+                    data-bs-dismiss="toast"
+            ></button>
+        </div>
+    </div>
+</div>
+<!-- 🔥 END OF TOAST CONTAINER -->
+
+<div id="root"></div>
+
+<!-- Bootstrap JS (required for Toasts) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
